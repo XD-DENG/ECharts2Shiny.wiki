@@ -1,0 +1,37 @@
+
+### V0.1.4 
+
+* Added `point.size`, `point.type`, `line.width` and `line.type` arguments for **line charts**;
+
+* Added `point.size` and `point.type` argument for **scatter plots**;
+
+* Added **Step Line Chart**. Users can use it by specifying `step` in line chart functioon.
+
+* Figured out the conflict between **word cloud** and other charts. Now we can use all kinds of charts in one application (previously, the word cloud can't be used together other charts)
+
+* Compressed ECharts library file. Also merged the main JS library with the word cloud extension file, so that users don't need to load extension JS file separately for word cloud.
+
+### V0.1.3
+
+* Added STACK line plot;
+
+* Added STACK bar plot.
+
+* For bar chart, added one more option about "stack" or "tiled", so that end-users can choose and change between "stack" and "tiled" in the final interactive charts;
+
+* Added options to determine if we show legends or not, and if we show tool bar or not.
+
+* Added Scatter plots (including the auto.scale argument for it).
+
+* We use includeScript() function to help include JS files into the apps, so that we no longer need to explicitly build a "www" folder and copy the JS scripts into the users' Shiny apps. This is a quite big progress for this pacakge.
+
+* Figured out the reactive data issue. Previously, if we use reactive() function to introduce some data and use it to plot with this package, we will encounter scope error. But now we can use reactive data seamlessly (by making use of `isolate()` function in our functions). This is a big progress too.  
+
+* Additiaonlly, regarding the reactive data, we solved the issue in which the chart can't respond to the change in the reactive data. That is, we can use `input$` to change the reactive data, but the chart will not be updated accordingly automatically. Fortunately, we found that this issue can be perfectly solved by using the chart rendering function together with the `observeEvent()` function. 
+
+* Added Radar charts feature.
+
+* Added wordcloud feature using the extension publised by ECharts team recently.
+
+### V0.1.2
+Published on CRAN. A very "alpha" version
