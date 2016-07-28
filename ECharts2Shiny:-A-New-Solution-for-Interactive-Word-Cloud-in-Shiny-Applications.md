@@ -11,6 +11,4 @@
 
 But in this article, we only only cover the **Word Cloud** feature. For other charts, you may want to refer to [ECharts2Shiny examples](https://github.com/XD-DENG/ECharts2Shiny/tree/master/examples).
  
-..............
-
-.............
+(To be continued)
