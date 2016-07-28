@@ -1,3 +1,13 @@
+### V0.1.5
+
+* Line Charts, Bar Charts and Scatter Plots can deal with **NA values** now.
+
+* Added `font.size.legend` argument for all charts with **legend bar** applicable, to help users better customize the legend bar.
+
+* Added arguments `font.size.axis.x`, `font.size.axis.y`, `rotate.axis.x`, and `rotate.axis.y` for **line charts**, **bar charts**, and **scatter plots**. These arguments can help users better customize the charts.
+
+* Added **Heat Map** function.
+
 
 ### V0.1.4 
 
