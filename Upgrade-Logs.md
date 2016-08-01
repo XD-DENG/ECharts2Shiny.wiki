@@ -8,6 +8,8 @@
 
 * Added **Heat Map** function.
 
+* Added `show.label` argument for pie charts.
+
 
 ### V0.1.4 
 
