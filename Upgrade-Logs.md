@@ -10,6 +10,8 @@
 
 * Added `show.label` argument for pie charts.
 
+* With `animation` argument, users can decide if they want to display the charts with animation (not available for word cloud or heat map)
+
 
 ### V0.1.4 
 
