@@ -12,6 +12,7 @@
 However, in this wiki, we would only cover the **Word Cloud** feature. For other charts, you may want to refer to [ECharts2Shiny examples](https://github.com/XD-DENG/ECharts2Shiny/tree/master/examples).
  
 ## Data Input
+
 **ECharts2Shiny** can accept two types of data input for plotting, **vector** and **data.frame**.
 
 ### Vector as Data Input
@@ -76,3 +77,26 @@ ui <- fluidPage(
 # Run the application --------------------------------------
 shinyApp(ui = ui, server = server)
 ```
+
+
+## Shape
+
+The default shape of the word cloud delivered by **ECharts2Shiny** is 'circle'. However, you can also have your word cloud with other shapes, including
+- "circle" (default value)
+- "cardioid"
+- "diamond"
+- "triangle-forward"
+- "triangle"
+- "pentagon"
+- "star"
+
+The only extra work you need to do is to specify the `shape` argument, like `shape = "diamond"`. You may also refer to [another example](https://github.com/XD-DENG/ECharts2Shiny/tree/better-examples/examples/example-8%20word%20cloud%20-%20more%20shapes).
+
+
+## Other Useful Arguments
+
+Another two arguments, `sizeRange` and `rotationRange`, are also useful in order to customize your word cloud charts.
+
+`sizeRange` is the font size range in the word cloud. It should be a vector of length two, like `c(15, 50)`. These two numbers would be the font sizes of the two elements with the lowest or highest frequencies.
+
+`rotationRange` is the rotation angle range in the word cloud. It should be a vector of length two as well, like `c(-45, 45)`. All elements in the word cloud would rotate randomly within this given range.
