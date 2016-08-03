@@ -45,6 +45,9 @@ ui <- fluidPage(
 # Run the application --------------------------------------
 shinyApp(ui = ui, server = server)
 ```
+<p align="center">
+<img src="http://me.seekingqed.com/files/ECharts2Shiny_word_cloud_wiki_1.PNG" style="width:50%;"/>
+</p>
 
 ### data.frame as Data Input
 
@@ -77,7 +80,9 @@ ui <- fluidPage(
 # Run the application --------------------------------------
 shinyApp(ui = ui, server = server)
 ```
-
+<p align="center">
+<img src="http://me.seekingqed.com/files/ECharts2Shiny_word_cloud_wiki_2.PNG" style="width:50%;"/>
+</p>
 
 ## Shape
 
@@ -92,6 +97,9 @@ The default shape of the word cloud delivered by **ECharts2Shiny** is 'circle'. 
 
 The only extra work you need to do is to specify the `shape` argument, like `shape = "diamond"`. You may also refer to [a full example](https://github.com/XD-DENG/ECharts2Shiny/tree/better-examples/examples/example-8%20word%20cloud%20-%20more%20shapes).
 
+<p align="center">
+<img src="http://me.seekingqed.com/files/ECharts2Shiny_word_cloud_wiki_3.PNG" style="width:50%;"/>
+</p>
 
 ## Other Useful Arguments
 
