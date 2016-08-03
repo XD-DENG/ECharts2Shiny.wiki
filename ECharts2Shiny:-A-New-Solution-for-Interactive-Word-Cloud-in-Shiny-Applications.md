@@ -90,7 +90,7 @@ The default shape of the word cloud delivered by **ECharts2Shiny** is 'circle'. 
 - "pentagon"
 - "star"
 
-The only extra work you need to do is to specify the `shape` argument, like `shape = "diamond"`. You may also refer to [another example](https://github.com/XD-DENG/ECharts2Shiny/tree/better-examples/examples/example-8%20word%20cloud%20-%20more%20shapes).
+The only extra work you need to do is to specify the `shape` argument, like `shape = "diamond"`. You may also refer to [a full example](https://github.com/XD-DENG/ECharts2Shiny/tree/better-examples/examples/example-8%20word%20cloud%20-%20more%20shapes).
 
 
 ## Other Useful Arguments
