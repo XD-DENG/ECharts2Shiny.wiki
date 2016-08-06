@@ -1,3 +1,14 @@
+### V0.2.2
+
+* Refined the examples in documents
+
+* added **resize** feature for all eight charts, so that the size of the charts will automatically adjust according to the change in the browser window size.
+
+
+### V0.2.1
+
+Version on CRAN
+
 ### V0.1.5
 
 * Line Charts, Bar Charts and Scatter Plots can deal with **NA values** now.
